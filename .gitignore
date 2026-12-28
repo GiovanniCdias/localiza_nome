@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+BASE_DADOS/*
+entrada/*
+saida/*
+!BASE_DADOS/.gitkeep
+!entrada/.gitkeep
+!saida/.gitkeep

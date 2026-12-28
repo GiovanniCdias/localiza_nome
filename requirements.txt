@@ -1,0 +1,6 @@
+pandas
+pdfplumber==0.11.11
+openpyxl
+fonttools
+numpy
+Pillow
